@@ -1,20 +1,21 @@
-UK Road Accident Analysis Dashboard (2024–2025)
+UK ROAD ACCIDENT ANALYSIS DASHBOARD(2024–2025)
 
-Project Overview
+PROJECT OVERVIEW
 
 This project analyzes road accident data from the United Kingdom for the years 2024 and 2025. The dataset was analyzed using Microsoft Excel, where Pivot Tables, KPIs and dashboard visualizations were created to uncover key patterns in road accident casualties.
 The goal of this analysis was to transform raw accident data into meaningful insights that can help understand factors contributing to road incidents.
+
 ![UK Road Accident Dashboard](Dashboard%20.png)
 
-Objectives
+OBJECTIVES
 
-Analyze road accident casualty trends.
-Identify which vehicle types contribute most to accidents.
-Examine how road type, road surface and light conditions affect accident frequency.
-Compare urban vs rural accident distribution.
-Build a simple interactive Excel dashboard for data exploration.
+1.Analyze road accident casualty trends.
+2.Identify which vehicle types contribute most to accidents.
+3.Examine how road type, road surface and light conditions affect accident frequency.
+4.Compare urban vs rural accident distribution.
+5.Build a simple interactive Excel dashboard for data exploration.
 
-Dataset Information
+DATASET INFORMATION
 
 The dataset contains 417,883 total casualties recorded across different categories including:
 -Vehicle Type
@@ -25,56 +26,56 @@ The dataset contains 417,883 total casualties recorded across different categori
 
 Monthly Trend
 
-Vehicle Type
-Cars: 333,485 casualties (highest)
-Bikes: 33,672
-Vans: 33,472
-Buses: 12,798
-Agricultural Vehicles: 1,032
+VEHICLE TYPE
+-Cars: 333,485 casualties (highest)
+-Bikes: 33,672
+-Vans: 33,472
+-Buses: 12,798
+-Agricultural Vehicles: 1,032
 
-Road Type
-Single Carriageway: 309.7K casualties
-Dual Carriageway: 67.4K
-Roundabouts: 26.8K
-One-way Streets & Slip Roads: Lower casualty numbers.
+ROAD TYPE
+-Single Carriageway: 309.7K casualties
+-Dual Carriageway: 67.4K
+-Roundabouts: 26.8K
+-One-way Streets & Slip Roads: Lower casualty numbers.
 
-Road Surface Conditions
-Dry Roads: 279,445 casualties
-Wet Roads: 115,261
-Snow/Ice: 22,781
+ROAD SURFACE CONDITIONS
+-Dry Roads: 279,445 casualties
+-Wet Roads: 115,261
+-Snow/Ice: 22,781
 
-Urban vs Rural
-Urban Areas: 255.9K casualties
-Rural Areas: 162K casualties
+UBBAN VS RURAL
+-Urban Areas: 255.9K casualties
+-Rural Areas: 162K casualties
 
-Light Conditions
-Daylight: 305K casualties
-Dark Conditions: 112.9K casualties
+LIGHT CONDITIONS
+-Daylight: 305K casualties
+-Dark Conditions: 112.9K casualties
 
-Tools Used
-Microsoft Excel
-Pivot Tables
-KPI Metrics
-Data Cleaning
-Dashboard Visualization
+TOOLS USED
+-Microsoft Excel
+-Pivot Tables
+-KPI Metrics
+-Data Cleaning
+-Dashboard Visualization
 
-Dashboard Features
+DASHBOARD FEATURES
 The Excel dashboard includes filters for:
-Year (2024 & 2025)
-Vehicle Type
-Road Type
-Road Surface Condition
-Urban vs Rural
-Light Conditions
-Monthly Trends
+-Year (2024 & 2025)
+-Vehicle Type
+-Road Type
+-Road Surface Condition
+-Urban vs Rural
+-Light Conditions
+-Monthly Trends
 
-Key Takeaway
+KEY TAKEAWAYS
 Most road accidents occurred during normal driving conditions (dry roads, daylight, urban areas), suggesting that traffic volume and driver behavior are major contributors rather than extreme weather conditions.
 
-Future Improvements
-Build the dashboard using Power BI or Tableau
-Add geographical mapping of accident hotspots
-Include predictive analysis using Python
+FUTURE IMPROVEMENTS
+1.Build the dashboard using Power BI or Tableau
+2.Add geographical mapping of accident hotspots
+3.Include predictive analysis using Python
 
-Author
-Analyst JAY
+AUTHOR
+JAMES GITHAE MASAULU
