@@ -4,6 +4,7 @@ Project Overview
 
 This project analyzes road accident data from the United Kingdom for the years 2024 and 2025. The dataset was analyzed using Microsoft Excel, where Pivot Tables, KPIs and dashboard visualizations were created to uncover key patterns in road accident casualties.
 The goal of this analysis was to transform raw accident data into meaningful insights that can help understand factors contributing to road incidents.
+![UK Road Accident Dashboard](Dashboard%20.png)
 
 Objectives
 
